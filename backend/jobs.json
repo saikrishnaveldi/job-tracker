@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "company": "Acme Corp",
+    "role": "Software Engineer Intern",
+    "status": "Interview",
+    "applied_date": "2026-12-20",
+    "notes": "Technical round scheduled for next week"
+  },
+  {
+    "id": 2,
+    "company": "Globex",
+    "role": "Backend Developer",
+    "status": "Applied",
+    "applied_date": "2026-12-24",
+    "notes": "Referred by a college senior"
+  }
+]
